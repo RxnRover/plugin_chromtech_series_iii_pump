@@ -122,10 +122,10 @@
 				<Property Name="Bld_localDestDirType" Type="Str">relativeToProject</Property>
 				<Property Name="Bld_modifyLibraryFile" Type="Bool">true</Property>
 				<Property Name="Bld_previewCacheID" Type="Str">{C532961E-D017-49B9-B337-2E39F49895B0}</Property>
-				<Property Name="Bld_version.build" Type="Int">5</Property>
+				<Property Name="Bld_version.build" Type="Int">6</Property>
 				<Property Name="Bld_version.major" Type="Int">1</Property>
-				<Property Name="Destination[0].destName" Type="Str">ChromTech Pump Control Panel.exe</Property>
-				<Property Name="Destination[0].path" Type="Path">../build/Standalone/ChromTech Pump Control Panel.exe</Property>
+				<Property Name="Destination[0].destName" Type="Str">ChromTech Series III.exe</Property>
+				<Property Name="Destination[0].path" Type="Path">../build/Standalone/ChromTech Series III.exe</Property>
 				<Property Name="Destination[0].path.type" Type="Str">relativeToProject</Property>
 				<Property Name="Destination[0].preserveHierarchy" Type="Bool">true</Property>
 				<Property Name="Destination[0].type" Type="Str">App</Property>
@@ -133,19 +133,24 @@
 				<Property Name="Destination[1].path" Type="Path">../build/Standalone/data</Property>
 				<Property Name="Destination[1].path.type" Type="Str">relativeToProject</Property>
 				<Property Name="DestinationCount" Type="Int">2</Property>
-				<Property Name="Source[0].itemID" Type="Str">{9CF0659E-10C6-40F6-BF4B-19EA2C42D2F2}</Property>
+				<Property Name="Source[0].itemID" Type="Str">{E7D58CFD-1CB3-4DC0-BD6E-4696B9A164FF}</Property>
 				<Property Name="Source[0].type" Type="Str">Container</Property>
 				<Property Name="Source[1].destinationIndex" Type="Int">0</Property>
 				<Property Name="Source[1].itemID" Type="Ref">/My Computer/ChromTech Series III Plugin.lvlib/Main.vi</Property>
 				<Property Name="Source[1].sourceInclusion" Type="Str">TopLevel</Property>
 				<Property Name="Source[1].type" Type="Str">VI</Property>
-				<Property Name="SourceCount" Type="Int">2</Property>
+				<Property Name="Source[2].destinationIndex" Type="Int">0</Property>
+				<Property Name="Source[2].itemID" Type="Ref">/My Computer/ChromTech Series III Plugin.lvlib</Property>
+				<Property Name="Source[2].Library.allowMissingMembers" Type="Bool">true</Property>
+				<Property Name="Source[2].sourceInclusion" Type="Str">Include</Property>
+				<Property Name="Source[2].type" Type="Str">Library</Property>
+				<Property Name="SourceCount" Type="Int">3</Property>
 				<Property Name="TgtF_fileDescription" Type="Str">Stand-alone executable build for the pump control panel.</Property>
 				<Property Name="TgtF_internalName" Type="Str">Standalone</Property>
-				<Property Name="TgtF_legalCopyright" Type="Str">Copyright © 2019 </Property>
+				<Property Name="TgtF_legalCopyright" Type="Str">Copyright © 2026</Property>
 				<Property Name="TgtF_productName" Type="Str">ChromTech Pump Control Panel</Property>
 				<Property Name="TgtF_targetfileGUID" Type="Str">{FE665471-92C8-4B70-A4E2-675CAEC47AEC}</Property>
-				<Property Name="TgtF_targetfileName" Type="Str">ChromTech Pump Control Panel.exe</Property>
+				<Property Name="TgtF_targetfileName" Type="Str">ChromTech Series III.exe</Property>
 				<Property Name="TgtF_versionIndependent" Type="Bool">true</Property>
 			</Item>
 		</Item>
