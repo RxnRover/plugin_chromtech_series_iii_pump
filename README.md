@@ -17,3 +17,18 @@ Download this plugin by clicking the "Code" button in the top right of its
 GitHub repository and selecting "Download ZIP". Extract the ZIP file into your 
 `<documents>/Plugins/Hardware/Pumps/` directory to finish installation. 
 Create the `Hardware/Pumps` subdirectories if they do not already exist.
+
+### Standalone Installation (Rxn Rover exectuable `rxnrover.exe`)
+
+1. In LabVIEW, build this plugin as a packed project libray (`.lvlibp`)
+2. Create a folder for the plugin containing:
+    - the build `lvlipb` file
+    - `plugin.conf`
+    - any other files the plugin needs
+3. Move the folder into the `plugins` folder inside Rxn Rover's top-level folder:
+        <Rxn Rover folder>/
+            -- rxnrover.exe
+            -- plugins/
+                    <plugin folder>
+                        <plugin name>.lvlibp
+                        plugin.conf
